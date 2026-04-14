@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오수완 - 매일의 수영을 기록하다</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Outfit:wght@500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">오수완 🌊</div>
+            <a href="#join" class="btn-cta-small">베타 테스트 참여</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1 class="fade-in">매일의 수영을<br><span class="highlight">가장 예쁘게</span> 기록하세요</h1>
+                <p class="fade-in">터치 몇 번으로 끝나는 나만의 수영 다이어리. 돌고래 코치가 당신의 성장을 함께합니다.</p>
+                <div class="hero-image fade-in">
+                    <img src="assets/1.png" alt="오수완 메인 화면">
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2>수영인을 위한 <span class="highlight">심플하고 강력한</span> 기능</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <img src="assets/2.png" alt="실시간 타이머">
+                        <h3>방해 없는 실시간 기록</h3>
+                        <p>직관적인 타이머가 멈춤 없이 든든하게 수영을 측정해 줍니다.</p>
+                    </div>
+                    <div class="feature-card">
+                        <img src="assets/3.png" alt="일기 작성">
+                        <h3>대화하듯 기록하는 일기</h3>
+                        <p>오늘의 수코, 영법, 메모를 돌고래와 대화하듯이 쏙쏙 남기세요.</p>
+                    </div>
+                    <div class="feature-card">
+                        <img src="assets/4.png" alt="히스토리">
+                        <h3>차곡차곡 쌓이는 히스토리</h3>
+                        <p>내가 해온 모든 수영 기록들이 예쁜 카드로 정리됩니다.</p>
+                    </div>
+                    <div class="feature-card">
+                        <img src="assets/5.png" alt="통계">
+                        <h3>스마트한 통계 분석</h3>
+                        <p>이번 달 누적 거리와 수영 영법 비중을 한눈에 확인하세요.</p>
+                    </div>
+                    <div class="feature-card">
+                        <img src="assets/6.png" alt="캘린더">
+                        <h3>오수완 금빛 도장 쾅!</h3>
+                        <p>캘린더를 황금빛 코인으로 채우며 수영의 재미를 느껴보세요.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="join" class="recruit">
+            <div class="container">
+                <div class="recruit-box">
+                    <h2>베타테스터 모집 중 🐬</h2>
+                    <p>가장 먼저 오수완을 경험하고, 성장을 함께할 20인의 주인공을 찾습니다.</p>
+                    <form id="beta-form">
+                        <input type="email" id="email" placeholder="Google Play 이메일 주소를 입력해 주세요" required>
+                        <button type="submit" class="btn-primary">베타 테스트 신청하기</button>
+                    </form>
+                    <div id="success-msg" class="hidden">
+                        <h3>신청이 완료되었습니다! 🎉</h3>
+                        <p>베타 테스트 참여 안내를 입력해주신 이메일로 보내드릴게요.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 오수완 (SwimLog). All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
