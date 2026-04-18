@@ -1,6 +1,4 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const form = document.getElementById('beta-form');
-    const successMsg = document.getElementById('success-msg');
     
     // Smooth scroll for anchor links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -12,34 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Form submission
-    form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        
-        const email = document.getElementById('email').value;
-        
-        if (email) {
-            // Simulate API call
-            form.style.opacity = '0.5';
-            form.querySelector('button').innerText = '신청 중...';
-            form.querySelector('button').disabled = true;
-            
-            setTimeout(() => {
-                form.classList.add('hidden');
-                successMsg.classList.remove('hidden');
-                console.log('Beta recruitment email captured:', email);
-                
-                // In production, you would use fetch() to send this to a backend or service:
-                /*
-                fetch('https://your-api.com/beta-signup', {
-                    method: 'POST',
-                    body: JSON.stringify({ email: email }),
-                    headers: { 'Content-Type': 'application/json' }
-                });
-                */
-            }, 1500);
-        }
-    });
+    // Form submission has been replaced with a direct Notion link button.
 
     // Intersection Observer for fade-in effect on scroll
     const observerOptions = {
