@@ -206,6 +206,8 @@ input[type="email"] {
 }
 
 .btn-primary {
+    display: inline-block;
+    text-decoration: none;
     padding: 1rem 2rem;
     border-radius: 12px;
     border: none;
@@ -220,6 +222,19 @@ input[type="email"] {
 .btn-primary:hover {
     transform: scale(1.02);
     background-color: var(--white);
+}
+
+.cta-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn-subtext {
+    font-size: 0.85rem;
+    opacity: 0.8;
+    margin-top: 0.5rem;
 }
 
 .btn-cta-small {
